@@ -18,7 +18,7 @@ jobs:
         run: |
           unzip -o anwar-project.zip -d .
           ls -la
-          cd anwar_android_project
+          
           ls -la
 
       - name: Set up Java
@@ -34,11 +34,11 @@ jobs:
 
       - name: Build APK
         run: |
-          cd anwar_android_project
+          
           gradle assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: Anwar-Alfurat-APK
-          path: anwar_android_project/app/build/outputs/apk/debug/app-debug.apk
+          path: app/build/outputs/apk/debug/app-debug.apk
